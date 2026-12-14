@@ -1,0 +1,481 @@
+{
+  "dataset": "Reuters-21578 Distribution 1.0 (ModLewis)",
+  "train_rows": 270,
+  "test_rows": 270,
+  "train_documents": 267,
+  "test_documents": 262,
+  "topics": [
+    "acq",
+    "corn",
+    "crude",
+    "earn",
+    "interest",
+    "money-fx",
+    "ship",
+    "trade",
+    "wheat"
+  ],
+  "total_features": 200,
+  "config": {
+    "archive": "data/reuters21578.tar.gz",
+    "synthetic": false,
+    "algorithms": [
+      "pso",
+      "ga",
+      "gsa"
+    ],
+    "percentages": [
+      20.0
+    ],
+    "topic_set": "paper",
+    "population": 5,
+    "iterations": 3,
+    "alpha": 0.99,
+    "folds": 2,
+    "seed": 1234,
+    "jobs": 1,
+    "min_df": 3,
+    "max_features": 200,
+    "limit_per_topic": 30,
+    "lemmatize": false,
+    "output": "examples/reuters-smoke-report.json"
+  },
+  "baseline": {
+    "accuracy": 0.725925925925926,
+    "macro_f1": 0.7204315307605309,
+    "classification_report": {
+      "acq": {
+        "precision": 0.7297297297297297,
+        "recall": 0.9,
+        "f1-score": 0.8059701492537313,
+        "support": 30.0
+      },
+      "corn": {
+        "precision": 0.7,
+        "recall": 0.4666666666666667,
+        "f1-score": 0.56,
+        "support": 30.0
+      },
+      "crude": {
+        "precision": 0.65,
+        "recall": 0.8666666666666667,
+        "f1-score": 0.7428571428571429,
+        "support": 30.0
+      },
+      "earn": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 30.0
+      },
+      "interest": {
+        "precision": 0.6875,
+        "recall": 0.7333333333333333,
+        "f1-score": 0.7096774193548387,
+        "support": 30.0
+      },
+      "money-fx": {
+        "precision": 0.7083333333333334,
+        "recall": 0.5666666666666667,
+        "f1-score": 0.6296296296296297,
+        "support": 30.0
+      },
+      "ship": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5333333333333333,
+        "f1-score": 0.5925925925925926,
+        "support": 30.0
+      },
+      "trade": {
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "f1-score": 0.8571428571428571,
+        "support": 30.0
+      },
+      "wheat": {
+        "precision": 0.6285714285714286,
+        "recall": 0.7333333333333333,
+        "f1-score": 0.676923076923077,
+        "support": 30.0
+      },
+      "accuracy": 0.725925925925926,
+      "macro avg": {
+        "precision": 0.7321092196092196,
+        "recall": 0.725925925925926,
+        "f1-score": 0.7204315307605309,
+        "support": 270.0
+      },
+      "weighted avg": {
+        "precision": 0.7321092196092196,
+        "recall": 0.725925925925926,
+        "f1-score": 0.720431530760531,
+        "support": 270.0
+      }
+    }
+  },
+  "runs": [
+    {
+      "accuracy": 0.6074074074074074,
+      "macro_f1": 0.5920250093490043,
+      "classification_report": {
+        "acq": {
+          "precision": 0.6129032258064516,
+          "recall": 0.6333333333333333,
+          "f1-score": 0.6229508196721312,
+          "support": 30.0
+        },
+        "corn": {
+          "precision": 0.5,
+          "recall": 0.23333333333333334,
+          "f1-score": 0.3181818181818182,
+          "support": 30.0
+        },
+        "crude": {
+          "precision": 0.6304347826086957,
+          "recall": 0.9666666666666667,
+          "f1-score": 0.7631578947368421,
+          "support": 30.0
+        },
+        "earn": {
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.9285714285714286,
+          "support": 30.0
+        },
+        "interest": {
+          "precision": 0.5416666666666666,
+          "recall": 0.43333333333333335,
+          "f1-score": 0.48148148148148145,
+          "support": 30.0
+        },
+        "money-fx": {
+          "precision": 0.42105263157894735,
+          "recall": 0.26666666666666666,
+          "f1-score": 0.32653061224489793,
+          "support": 30.0
+        },
+        "ship": {
+          "precision": 0.3170731707317073,
+          "recall": 0.43333333333333335,
+          "f1-score": 0.36619718309859156,
+          "support": 30.0
+        },
+        "trade": {
+          "precision": 0.8235294117647058,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.875,
+          "support": 30.0
+        },
+        "wheat": {
+          "precision": 0.6,
+          "recall": 0.7,
+          "f1-score": 0.6461538461538462,
+          "support": 30.0
+        },
+        "accuracy": 0.6074074074074074,
+        "macro avg": {
+          "precision": 0.6051844321285749,
+          "recall": 0.6074074074074074,
+          "f1-score": 0.5920250093490043,
+          "support": 270.0
+        },
+        "weighted avg": {
+          "precision": 0.605184432128575,
+          "recall": 0.6074074074074074,
+          "f1-score": 0.5920250093490041,
+          "support": 270.0
+        }
+      },
+      "algorithm": "pso",
+      "percentage": 20.0,
+      "selected_count": 40,
+      "selected_terms": [
+        "association",
+        "bpd",
+        "chairman",
+        "companies",
+        "compared",
+        "dlrs",
+        "estimated",
+        "exploration",
+        "fall",
+        "farmers",
+        "fed",
+        "federal",
+        "funds",
+        "glickman",
+        "goods",
+        "group",
+        "high",
+        "imports",
+        "japanese",
+        "line",
+        "month",
+        "months",
+        "national",
+        "noted",
+        "oil",
+        "price",
+        "rates",
+        "reduce",
+        "reuter",
+        "sale",
+        "second",
+        "securities",
+        "shareholders",
+        "statement",
+        "stg",
+        "surplus",
+        "trade",
+        "usda",
+        "vs",
+        "wheat"
+      ],
+      "best_fitness": 0.3576666666666666,
+      "unique_cv_evaluations": 19,
+      "seconds": 0.3855909000000004
+    },
+    {
+      "accuracy": 0.6407407407407407,
+      "macro_f1": 0.6313193908306335,
+      "classification_report": {
+        "acq": {
+          "precision": 0.7352941176470589,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.78125,
+          "support": 30.0
+        },
+        "corn": {
+          "precision": 0.5625,
+          "recall": 0.3,
+          "f1-score": 0.391304347826087,
+          "support": 30.0
+        },
+        "crude": {
+          "precision": 0.65,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.7428571428571429,
+          "support": 30.0
+        },
+        "earn": {
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.9285714285714286,
+          "support": 30.0
+        },
+        "interest": {
+          "precision": 0.5882352941176471,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.425531914893617,
+          "support": 30.0
+        },
+        "money-fx": {
+          "precision": 0.4666666666666667,
+          "recall": 0.4666666666666667,
+          "f1-score": 0.4666666666666667,
+          "support": 30.0
+        },
+        "ship": {
+          "precision": 0.375,
+          "recall": 0.5,
+          "f1-score": 0.42857142857142855,
+          "support": 30.0
+        },
+        "trade": {
+          "precision": 0.84375,
+          "recall": 0.9,
+          "f1-score": 0.8709677419354839,
+          "support": 30.0
+        },
+        "wheat": {
+          "precision": 0.6,
+          "recall": 0.7,
+          "f1-score": 0.6461538461538462,
+          "support": 30.0
+        },
+        "accuracy": 0.6407407407407407,
+        "macro avg": {
+          "precision": 0.6468273420479301,
+          "recall": 0.6407407407407407,
+          "f1-score": 0.6313193908306335,
+          "support": 270.0
+        },
+        "weighted avg": {
+          "precision": 0.6468273420479304,
+          "recall": 0.6407407407407407,
+          "f1-score": 0.6313193908306334,
+          "support": 270.0
+        }
+      },
+      "algorithm": "ga",
+      "percentage": 20.0,
+      "selected_count": 40,
+      "selected_terms": [
+        "added",
+        "ago",
+        "bills",
+        "budget",
+        "company",
+        "credit",
+        "crop",
+        "days",
+        "dlrs",
+        "earlier",
+        "energy",
+        "farmers",
+        "federal",
+        "funds",
+        "goods",
+        "grain",
+        "imports",
+        "increase",
+        "lower",
+        "market",
+        "offer",
+        "oil",
+        "products",
+        "rates",
+        "record",
+        "reserve",
+        "reserves",
+        "securities",
+        "shareholders",
+        "shares",
+        "shr",
+        "stocks",
+        "surplus",
+        "told",
+        "trade",
+        "trading",
+        "vs",
+        "wheat",
+        "world",
+        "year"
+      ],
+      "best_fitness": 0.43833333333333324,
+      "unique_cv_evaluations": 20,
+      "seconds": 0.43685500000000044
+    },
+    {
+      "accuracy": 0.6407407407407407,
+      "macro_f1": 0.6313193908306335,
+      "classification_report": {
+        "acq": {
+          "precision": 0.7352941176470589,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.78125,
+          "support": 30.0
+        },
+        "corn": {
+          "precision": 0.5625,
+          "recall": 0.3,
+          "f1-score": 0.391304347826087,
+          "support": 30.0
+        },
+        "crude": {
+          "precision": 0.65,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.7428571428571429,
+          "support": 30.0
+        },
+        "earn": {
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.9285714285714286,
+          "support": 30.0
+        },
+        "interest": {
+          "precision": 0.5882352941176471,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.425531914893617,
+          "support": 30.0
+        },
+        "money-fx": {
+          "precision": 0.4666666666666667,
+          "recall": 0.4666666666666667,
+          "f1-score": 0.4666666666666667,
+          "support": 30.0
+        },
+        "ship": {
+          "precision": 0.375,
+          "recall": 0.5,
+          "f1-score": 0.42857142857142855,
+          "support": 30.0
+        },
+        "trade": {
+          "precision": 0.84375,
+          "recall": 0.9,
+          "f1-score": 0.8709677419354839,
+          "support": 30.0
+        },
+        "wheat": {
+          "precision": 0.6,
+          "recall": 0.7,
+          "f1-score": 0.6461538461538462,
+          "support": 30.0
+        },
+        "accuracy": 0.6407407407407407,
+        "macro avg": {
+          "precision": 0.6468273420479301,
+          "recall": 0.6407407407407407,
+          "f1-score": 0.6313193908306335,
+          "support": 270.0
+        },
+        "weighted avg": {
+          "precision": 0.6468273420479304,
+          "recall": 0.6407407407407407,
+          "f1-score": 0.6313193908306334,
+          "support": 270.0
+        }
+      },
+      "algorithm": "gsa",
+      "percentage": 20.0,
+      "selected_count": 40,
+      "selected_terms": [
+        "added",
+        "ago",
+        "bills",
+        "budget",
+        "company",
+        "credit",
+        "crop",
+        "days",
+        "dlrs",
+        "earlier",
+        "energy",
+        "farmers",
+        "federal",
+        "funds",
+        "goods",
+        "grain",
+        "imports",
+        "increase",
+        "lower",
+        "market",
+        "offer",
+        "oil",
+        "products",
+        "rates",
+        "record",
+        "reserve",
+        "reserves",
+        "securities",
+        "shareholders",
+        "shares",
+        "shr",
+        "stocks",
+        "surplus",
+        "told",
+        "trade",
+        "trading",
+        "vs",
+        "wheat",
+        "world",
+        "year"
+      ],
+      "best_fitness": 0.43833333333333324,
+      "unique_cv_evaluations": 19,
+      "seconds": 0.39415140000000015
+    }
+  ]
+}

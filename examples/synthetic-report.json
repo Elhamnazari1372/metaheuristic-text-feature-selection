@@ -1,0 +1,241 @@
+{
+  "dataset": "synthetic",
+  "train_rows": 24,
+  "test_rows": 12,
+  "train_documents": 24,
+  "test_documents": 12,
+  "topics": [
+    "crude",
+    "earn",
+    "grain"
+  ],
+  "total_features": 20,
+  "config": {
+    "archive": "data\\reuters21578.tar.gz",
+    "synthetic": true,
+    "algorithms": [
+      "pso",
+      "ga",
+      "gsa"
+    ],
+    "percentages": [
+      50.0
+    ],
+    "topic_set": "paper",
+    "population": 5,
+    "iterations": 2,
+    "alpha": 0.99,
+    "folds": 2,
+    "seed": 1234,
+    "jobs": 1,
+    "min_df": 3,
+    "max_features": null,
+    "limit_per_topic": null,
+    "lemmatize": false,
+    "output": "examples\\synthetic-report.json"
+  },
+  "baseline": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "classification_report": {
+      "crude": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "earn": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "grain": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      }
+    }
+  },
+  "runs": [
+    {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "classification_report": {
+        "crude": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4.0
+        },
+        "earn": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4.0
+        },
+        "grain": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12.0
+        }
+      },
+      "algorithm": "pso",
+      "percentage": 50.0,
+      "selected_count": 10,
+      "selected_terms": [
+        "barrel",
+        "corn",
+        "grain",
+        "market",
+        "oil",
+        "petroleum",
+        "profit",
+        "refinery",
+        "report",
+        "wheat"
+      ],
+      "best_fitness": 0.0050000000000000044,
+      "unique_cv_evaluations": 11,
+      "seconds": 0.09291579999999922
+    },
+    {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "classification_report": {
+        "crude": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4.0
+        },
+        "earn": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4.0
+        },
+        "grain": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12.0
+        }
+      },
+      "algorithm": "ga",
+      "percentage": 50.0,
+      "selected_count": 10,
+      "selected_terms": [
+        "barrel",
+        "corn",
+        "grain",
+        "market",
+        "oil",
+        "petroleum",
+        "profit",
+        "refinery",
+        "report",
+        "wheat"
+      ],
+      "best_fitness": 0.0050000000000000044,
+      "unique_cv_evaluations": 15,
+      "seconds": 0.15119989999999994
+    },
+    {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "classification_report": {
+        "crude": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4.0
+        },
+        "earn": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4.0
+        },
+        "grain": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12.0
+        }
+      },
+      "algorithm": "gsa",
+      "percentage": 50.0,
+      "selected_count": 10,
+      "selected_terms": [
+        "barrel",
+        "corn",
+        "grain",
+        "market",
+        "oil",
+        "petroleum",
+        "profit",
+        "refinery",
+        "report",
+        "wheat"
+      ],
+      "best_fitness": 0.0050000000000000044,
+      "unique_cv_evaluations": 13,
+      "seconds": 0.10794559999999986
+    }
+  ]
+}
