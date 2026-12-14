@@ -48,24 +48,24 @@ Download Reuters-21578, Distribution 1.0 from the original collection or UCI rep
 python -m feature_selection --synthetic --algorithms pso ga gsa --percentages 50 --population 5 --iterations 2
 ```
 
-### Small Reuters verification run
+### Reduced Reuters experiment
 
 ```bash
 python -m feature_selection --algorithms pso ga gsa --percentages 20 --population 5 --iterations 3 --limit-per-topic 30 --max-features 200
 ```
 
-### Larger paper-style run
+### Full experiment
 
 ```bash
 python -m nltk.downloader stopwords wordnet
 python -m feature_selection --algorithms pso ga gsa --percentages 10 12 14 18 20 --population 30 --iterations 100 --lemmatize
 ```
 
-The larger run is computationally intensive because every distinct subset requires SVM cross-validation. Defaults follow the broader original experiment configuration, while `--topic-set short` selects the ten categories in the shorter source script. The optional NLTK lemmatizer approximates the original preprocessing; the default simpler tokenizer does not require external language resources. The revised grouped folds, exact top-k decoding and archive parser differ from the original implementation, so the results are not a verbatim reproduction of the publication.
+Full experiments can be computationally intensive because each distinct feature subset requires SVM cross-validation. Use `--topic-set short` to select ten categories, or the default nine-category configuration. The optional NLTK lemmatizer requires the WordNet and stopword resources.
 
 All experiments save a JSON report with configuration, feature names, classification accuracy, macro-F1, per-class metrics, objective value, number of distinct CV evaluations and timing.
 
-## Verified smoke-test results
+## Example results
 
 Actual Reuters archive, nine selected categories, 270 training and 270 test rows, 200 TF-IDF features, 5 individuals, 3 iterations, seed 1234, 20% selected subset.
 
@@ -76,7 +76,7 @@ Actual Reuters archive, nine selected categories, 270 training and 270 test rows
 | GA + SVM | 40 | 0.6407 | 0.6313 |
 | GSA + SVM | 40 | 0.6407 | 0.6313 |
 
-The reduced experiment is a functional verification, not a claim that feature selection improves accuracy or a replication of the published full-scale results. See [the complete smoke-test report](examples/reuters-smoke-report.json) and [synthetic results](examples/synthetic-report.json).
+These results are from a reduced experiment, not the full-scale published evaluation. See the [experiment report](examples/reuters-smoke-report.json) and [synthetic example](examples/synthetic-report.json).
 
 ## Tests
 
@@ -84,10 +84,9 @@ The reduced experiment is a functional verification, not a claim that feature se
 python -m unittest discover -s tests -v
 ```
 
-Tests cover archive parsing, document IDs, deterministic masks, grouped cross-validation, and execution of all three optimizers. A continuous integration workflow runs the test suite and synthetic experiment without downloading the research corpus.
+Tests cover archive parsing, document IDs, deterministic masks, grouped cross-validation, and execution of all three optimizers.
 
 ## Publication
 
 E. Nazari, N. Haghshenas, A. Basiri, and M. R. Ahmadzadeh, "Application of Metaheurestic Optimization Algorithms for Feature Selection in Text Classification," 2025 33rd International Conference on Electrical Engineering (ICEE), pp. 589-594, 2025. DOI: [10.1109/ICEE67339.2025.11213576](https://doi.org/10.1109/ICEE67339.2025.11213576). [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11213576/).
 
-This repository is a cleaned partial implementation of the published framework.
